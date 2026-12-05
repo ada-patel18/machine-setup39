@@ -1,0 +1,6 @@
+[user]
+	name = Ada Patel
+	email = ada-patel18@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
